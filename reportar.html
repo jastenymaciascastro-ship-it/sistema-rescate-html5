@@ -5,101 +5,96 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Formulario para reportar animales que necesitan rescate.">
     <title>Rescate Animal | Reportar</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Rescate Animal</h1>
-        <p>Formulario de reporte ciudadano</p>
-        <nav aria-label="Navegación principal">
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="reportar.html" aria-current="page">Reportar un animal</a></li>
-                <li><a href="rescates.html">Registro de rescates</a></li>
-            </ul>
-        </nav>
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">RA</span><span>Rescate Animal</span></a>
+            <nav aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="reportar.html" aria-current="page">Reportar un animal</a></li>
+                    <li><a href="rescates.html">Registro de rescates</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
-
-    <main>
-        <section aria-labelledby="titulo-formulario">
-            <h2 id="titulo-formulario">Registrar un nuevo reporte</h2>
-            <p>Complete los campos solicitados. Los campos marcados como obligatorios deben contener información.</p>
-
-            <form action="#" method="get">
-                <fieldset>
-                    <legend>Información del animal</legend>
-
-                    <p>
-                        <label for="tipo-animal">Tipo de animal:</label>
-                        <select id="tipo-animal" name="tipo_animal" required>
-                            <option value="">Seleccione una opción</option>
-                            <option value="perro">Perro</option>
-                            <option value="gato">Gato</option>
-                            <option value="otro">Otro</option>
-                        </select>
-                    </p>
-
-                    <p>
-                        <label for="cantidad">Cantidad de animales:</label>
-                        <input type="number" id="cantidad" name="cantidad" min="1" max="20" value="1" required>
-                    </p>
-
-                    <p>
-                        <label for="condicion">Condición observada:</label>
-                        <select id="condicion" name="condicion" required>
-                            <option value="">Seleccione una condición</option>
-                            <option value="herido">Herido</option>
-                            <option value="abandonado">Abandonado</option>
-                            <option value="perdido">Perdido</option>
-                            <option value="riesgo">En situación de riesgo</option>
-                            <option value="otro">Otra</option>
-                        </select>
-                    </p>
-
-                    <p>
-                        <label for="descripcion">Descripción del caso:</label><br>
-                        <textarea id="descripcion" name="descripcion" rows="5" cols="45" minlength="10" maxlength="1000" required></textarea>
-                    </p>
-                </fieldset>
-
-                <fieldset>
-                    <legend>Ubicación del reporte</legend>
-                    <p>
-                        <label for="direccion">Dirección o referencia:</label>
-                        <input type="text" id="direccion" name="direccion" minlength="5" maxlength="150" required>
-                    </p>
-                    <p>
-                        <label for="ciudad">Ciudad:</label>
-                        <input type="text" id="ciudad" name="ciudad" required>
-                    </p>
-                </fieldset>
-
-                <fieldset>
-                    <legend>Datos de contacto</legend>
-                    <p>
-                        <label for="nombre">Nombre de quien reporta:</label>
-                        <input type="text" id="nombre" name="nombre" autocomplete="name" required>
-                    </p>
-                    <p>
-                        <label for="correo">Correo electrónico:</label>
-                        <input type="email" id="correo" name="correo" autocomplete="email" required>
-                    </p>
-                    <p>
-                        <label for="telefono">Teléfono:</label>
-                        <input type="tel" id="telefono" name="telefono" autocomplete="tel" pattern="[0-9+() -]{7,20}" required>
-                    </p>
-                </fieldset>
-
-                <p>
-                    <button type="submit">Enviar reporte</button>
-                    <button type="reset">Limpiar formulario</button>
-                </p>
-            </form>
+    <main class="container page-main">
+        <section class="page-intro" aria-labelledby="titulo-formulario">
+            <p class="eyebrow">REGISTRO CIUDADANO</p>
+            <h1 id="titulo-formulario">Registrar un nuevo reporte</h1>
+            <p>Complete los campos solicitados para describir la situación del animal. Los campos marcados son obligatorios.</p>
         </section>
+        <div class="alert alert-info">
+            <span class="alert-symbol" aria-hidden="true">i</span>
+            <div><strong>Información del reporte</strong><p>Proporcione datos claros y una referencia de ubicación que facilite la identificación del caso.</p></div>
+        </div>
+        <form class="form-card" action="#" method="get">
+            <fieldset>
+                <legend>Información del animal</legend>
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label for="tipo-animal">Tipo de animal <span class="required-mark">*</span></label>
+                        <select id="tipo-animal" name="tipo_animal" required>
+                            <option value="">Seleccione una opción</option><option value="perro">Perro</option><option value="gato">Gato</option><option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label for="cantidad">Cantidad de animales <span class="required-mark">*</span></label>
+                        <input type="number" id="cantidad" name="cantidad" min="1" max="20" value="1" required>
+                    </div>
+                    <div class="form-field form-field-full">
+                        <label for="condicion">Condición observada <span class="required-mark">*</span></label>
+                        <select id="condicion" name="condicion" required>
+                            <option value="">Seleccione una condición</option><option value="herido">Herido</option><option value="abandonado">Abandonado</option><option value="perdido">Perdido</option><option value="riesgo">En situación de riesgo</option><option value="otro">Otra</option>
+                        </select>
+                    </div>
+                    <div class="form-field form-field-full">
+                        <label for="descripcion">Descripción del caso <span class="required-mark">*</span></label>
+                        <textarea id="descripcion" name="descripcion" rows="5" minlength="10" maxlength="1000" required></textarea>
+                        <small>Describa las condiciones observadas (entre 10 y 1000 caracteres).</small>
+                    </div>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Ubicación del reporte</legend>
+                <div class="form-grid">
+                    <div class="form-field form-field-full">
+                        <label for="direccion">Dirección o referencia <span class="required-mark">*</span></label>
+                        <input type="text" id="direccion" name="direccion" minlength="5" maxlength="150" required>
+                    </div>
+                    <div class="form-field form-field-full">
+                        <label for="ciudad">Ciudad <span class="required-mark">*</span></label>
+                        <input type="text" id="ciudad" name="ciudad" required>
+                    </div>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Datos de contacto</legend>
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label for="nombre">Nombre de quien reporta <span class="required-mark">*</span></label>
+                        <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="correo">Correo electrónico <span class="required-mark">*</span></label>
+                        <input type="email" id="correo" name="correo" autocomplete="email" required>
+                    </div>
+                    <div class="form-field form-field-full">
+                        <label for="telefono">Teléfono <span class="required-mark">*</span></label>
+                        <input type="tel" id="telefono" name="telefono" autocomplete="tel" pattern="[0-9+() -]{7,20}" required>
+                    </div>
+                </div>
+            </fieldset>
+            <div class="button-group">
+                <button class="button button-primary" type="submit">Enviar reporte</button>
+                <button class="button button-secondary" type="reset">Limpiar formulario</button>
+            </div>
+        </form>
+        <p class="form-note">Los datos de este formulario son demostrativos. Esta maqueta no almacena ni envía reportes a un servidor.</p>
+        <p><a class="text-link" href="index.html">← Volver al inicio</a></p>
     </main>
-
-    <footer>
-        <p><small>Los datos de este formulario son demostrativos. Esta maqueta no almacena ni envía reportes a un servidor.</small></p>
-        <p><a href="index.html">Volver al inicio</a></p>
-    </footer>
+    <footer class="site-footer"><div class="container"><p>Sistema de Rescate Animal · Proyecto académico</p></div></footer>
 </body>
 </html>

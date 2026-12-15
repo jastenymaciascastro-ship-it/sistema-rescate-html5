@@ -5,82 +5,56 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Consulta de casos de rescate animal registrados.">
     <title>Rescate Animal | Registro de rescates</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Rescate Animal</h1>
-        <p>Consulta de reportes y casos de rescate</p>
-        <nav aria-label="Navegación principal">
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="reportar.html">Reportar un animal</a></li>
-                <li><a href="rescates.html" aria-current="page">Registro de rescates</a></li>
-            </ul>
-        </nav>
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">RA</span><span>Rescate Animal</span></a>
+            <nav aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="reportar.html">Reportar un animal</a></li>
+                    <li><a href="rescates.html" aria-current="page">Registro de rescates</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
-
-    <main>
-        <section aria-labelledby="titulo-registro">
-            <h2 id="titulo-registro">Registro de rescates</h2>
-            <p>La siguiente tabla contiene registros ficticios para demostrar la estructura de consulta del sistema.</p>
-
-            <table>
-                <caption>Casos de rescate registrados</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Código</th>
-                        <th scope="col">Animal</th>
-                        <th scope="col">Ubicación</th>
-                        <th scope="col">Fecha</th>
-                        <th scope="col">Estado</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>RA-001</td>
-                        <td>Perro</td>
-                        <td>Sector Centro</td>
-                        <td><time datetime="2026-10-20">20/10/2026</time></td>
-                        <td>Atendido</td>
-                    </tr>
-                    <tr>
-                        <td>RA-002</td>
-                        <td>Gato</td>
-                        <td>Sector Norte</td>
-                        <td><time datetime="2026-10-25">25/10/2026</time></td>
-                        <td>En seguimiento</td>
-                    </tr>
-                    <tr>
-                        <td>RA-003</td>
-                        <td>Perro</td>
-                        <td>Sector Sur</td>
-                        <td><time datetime="2026-11-02">02/11/2026</time></td>
-                        <td>En evaluación</td>
-                    </tr>
-                </tbody>
-            </table>
+    <main class="container page-main">
+        <section class="page-intro" aria-labelledby="titulo-registro">
+            <p class="eyebrow">SEGUIMIENTO DE CASOS</p>
+            <h1 id="titulo-registro">Registro de rescates</h1>
+            <p>Consulte los casos demostrativos y el estado de atención correspondiente.</p>
         </section>
-
-        <section aria-labelledby="estados">
+        <div class="card-grid status-grid">
+            <article class="ui-card status-card"><span class="badge badge-success">Atendido</span><strong>RA-001</strong><p>El caso recibió atención inicial.</p></article>
+            <article class="ui-card status-card"><span class="badge badge-warning">En seguimiento</span><strong>RA-002</strong><p>El equipo continúa verificando la situación.</p></article>
+            <article class="ui-card status-card"><span class="badge badge-info">En evaluación</span><strong>RA-003</strong><p>El reporte está pendiente de revisión.</p></article>
+        </div>
+        <section class="section" aria-labelledby="tabla-rescates">
+            <div class="section-heading"><div><p class="eyebrow">CONSULTA</p><h2 id="tabla-rescates">Casos registrados</h2></div></div>
+            <div class="table-wrap">
+                <table>
+                    <caption>Casos de rescate registrados</caption>
+                    <thead><tr><th scope="col">Código</th><th scope="col">Animal</th><th scope="col">Ubicación</th><th scope="col">Fecha</th><th scope="col">Estado</th></tr></thead>
+                    <tbody>
+                        <tr><td>RA-001</td><td>Perro</td><td>Sector Centro</td><td><time datetime="2026-10-20">20/10/2026</time></td><td><span class="badge badge-success">Atendido</span></td></tr>
+                        <tr><td>RA-002</td><td>Gato</td><td>Sector Norte</td><td><time datetime="2026-10-25">25/10/2026</time></td><td><span class="badge badge-warning">En seguimiento</span></td></tr>
+                        <tr><td>RA-003</td><td>Perro</td><td>Sector Sur</td><td><time datetime="2026-11-02">02/11/2026</time></td><td><span class="badge badge-info">En evaluación</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section class="section" aria-labelledby="estados">
             <h2 id="estados">Descripción de los estados</h2>
-            <dl>
-                <dt>Atendido</dt>
-                <dd>El caso recibió atención inicial.</dd>
-                <dt>En seguimiento</dt>
-                <dd>El equipo continúa verificando la situación del animal.</dd>
-                <dt>En evaluación</dt>
-                <dd>El reporte está pendiente de revisión.</dd>
+            <dl class="definition-list">
+                <dt>Atendido</dt><dd>El caso recibió atención inicial.</dd>
+                <dt>En seguimiento</dt><dd>El equipo continúa verificando la situación del animal.</dd>
+                <dt>En evaluación</dt><dd>El reporte está pendiente de revisión.</dd>
             </dl>
         </section>
-
-        <section aria-labelledby="nuevo-reporte">
-            <h2 id="nuevo-reporte">¿Conoce otro caso?</h2>
-            <p><a href="reportar.html">Registrar un nuevo reporte</a></p>
-        </section>
+        <aside class="alert alert-success"><span class="alert-symbol" aria-hidden="true">✓</span><div><strong>¿Conoce otro caso?</strong><p>Puede registrar una nueva situación para su revisión.</p><a class="text-link" href="reportar.html">Registrar un nuevo reporte →</a></div></aside>
     </main>
-
-    <footer>
-        <p><small>Sistema de Rescate Animal - Proyecto académico HTML5.</small></p>
-    </footer>
+    <footer class="site-footer"><div class="container"><p>Sistema de Rescate Animal · Proyecto académico</p></div></footer>
 </body>
 </html>
