@@ -5,56 +5,61 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Sistema de control de rescate y adopción responsable de animales.">
     <title>Rescate Animal | Inicio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Rescate Animal</h1>
-        <p>Plataforma de apoyo para el rescate y la adopción responsable</p>
-        <nav aria-label="Navegación principal">
-            <ul>
-                <li><a href="index.html" aria-current="page">Inicio</a></li>
-                <li><a href="reportar.html">Reportar un animal</a></li>
-                <li><a href="rescates.html">Registro de rescates</a></li>
-            </ul>
-        </nav>
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">RA</span><span>Rescate Animal</span></a>
+            <nav aria-label="Navegación principal">
+                <ul class="nav-list">
+                    <li><a href="index.html" aria-current="page">Inicio</a></li>
+                    <li><a href="reportar.html">Reportar un animal</a></li>
+                    <li><a href="rescates.html">Registro de rescates</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
-
-    <main>
-        <section aria-labelledby="bienvenida">
-            <h2 id="bienvenida">Bienvenido al sistema de rescate</h2>
-            <p>Este sitio permite organizar información sobre animales que necesitan ayuda, registrar reportes y consultar los casos atendidos por la comunidad.</p>
+    <main class="container">
+        <section class="hero" aria-labelledby="bienvenida">
+            <div>
+                <p class="eyebrow">SISTEMA DE CONTROL Y ATENCIÓN ANIMAL</p>
+                <h1 id="bienvenida">Rescate Animal</h1>
+                <p class="hero-lead">Plataforma de apoyo para el rescate y la adopción responsable.</p>
+                <p>Organiza información sobre animales que necesitan ayuda, facilita el registro de reportes y permite consultar los casos atendidos por la comunidad.</p>
+                <div class="button-group">
+                    <a class="button button-primary" href="reportar.html">Reportar un caso</a>
+                    <a class="button button-outline" href="rescates.html">Consultar rescates</a>
+                </div>
+            </div>
+            <div class="hero-art" aria-hidden="true"><span>🐾</span><strong>Una oportunidad<br>para cada vida</strong></div>
         </section>
-
-        <section aria-labelledby="objetivo">
-            <h2 id="objetivo">Nuestro objetivo</h2>
-            <article>
-                <h3>Atención y protección animal</h3>
-                <p>Facilitar la comunicación entre ciudadanos y voluntarios para identificar situaciones de riesgo, coordinar rescates y promover hogares responsables.</p>
-            </article>
+        <section class="section" aria-labelledby="objetivo">
+            <div class="section-heading"><div><p class="eyebrow">PROPÓSITO DEL PROYECTO</p><h2 id="objetivo">Atención y protección animal</h2></div></div>
+            <p>Facilitar la comunicación entre ciudadanos y voluntarios para identificar situaciones de riesgo, coordinar rescates y promover hogares responsables.</p>
         </section>
-
-        <section aria-labelledby="acciones">
-            <h2 id="acciones">Acciones principales</h2>
-            <article>
-                <h3>Reportar un caso</h3>
-                <p>Registre la ubicación y las condiciones del animal para que el equipo pueda revisar la información.</p>
-                <p><a href="reportar.html">Ir al formulario de reporte</a></p>
-            </article>
-            <article>
-                <h3>Consultar rescates</h3>
-                <p>Revise los casos registrados y su estado de atención.</p>
-                <p><a href="rescates.html">Consultar el registro de rescates</a></p>
-            </article>
+        <section class="section" aria-labelledby="acciones">
+            <div class="section-heading"><div><p class="eyebrow">FUNCIONES PRINCIPALES</p><h2 id="acciones">¿Qué desea realizar?</h2></div></div>
+            <div class="card-grid">
+                <article class="ui-card action-card">
+                    <span class="card-icon" aria-hidden="true">📝</span>
+                    <h3>Reportar un caso</h3>
+                    <p>Registre el tipo de animal, su condición y la ubicación para que el equipo pueda revisar la información.</p>
+                    <a class="text-link" href="reportar.html">Abrir formulario <span aria-hidden="true">→</span></a>
+                </article>
+                <article class="ui-card action-card">
+                    <span class="card-icon" aria-hidden="true">📋</span>
+                    <h3>Consultar rescates</h3>
+                    <p>Revise los casos demostrativos y conozca los estados de atención y seguimiento.</p>
+                    <a class="text-link" href="rescates.html">Ver registro <span aria-hidden="true">→</span></a>
+                </article>
+            </div>
         </section>
-
-        <aside aria-label="Recomendación">
-            <h2>Si encuentra un animal en peligro</h2>
-            <p>Mantenga una distancia segura, evite ponerlo en riesgo y registre una ubicación precisa. Si existe peligro inmediato para las personas o el animal, contacte a los servicios locales correspondientes.</p>
+        <aside class="alert alert-info" aria-label="Recomendación">
+            <span class="alert-symbol" aria-hidden="true">i</span>
+            <div><strong>Recomendación</strong><p>Si encuentra un animal en peligro, mantenga una distancia segura y registre una ubicación precisa. Si existe peligro inmediato, contacte a los servicios locales correspondientes.</p></div>
         </aside>
     </main>
-
-    <footer>
-        <p><small>Sistema de Rescate Animal - Proyecto académico HTML5.</small></p>
-    </footer>
+    <footer class="site-footer"><div class="container"><p>Sistema de Rescate Animal · Proyecto académico</p></div></footer>
 </body>
 </html>
